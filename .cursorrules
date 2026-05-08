@@ -1,0 +1,1 @@
+Sempre que me ajudares com Git, garante que: 1. Nunca trabalhamos na main. 2. Novas funcionalidades vão para branches 'feature/'. 3. Commits seguem o padrão 'feat:', 'fix:' ou 'docs:'. 4. Todas as funcionalidades devem ser integradas primeiro na 'develop'.
